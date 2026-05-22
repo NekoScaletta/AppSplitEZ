@@ -1,0 +1,37 @@
+{
+  "expo": {
+    "name": "SplitEZ",
+    "slug": "splitez",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "scheme": "splitez",
+    "userInterfaceStyle": "automatic",
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#0f172a"
+      },
+      "package": "com.splitez.app"
+    },
+    "plugins": [
+      "expo-router",
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "SplitEZ dùng camera để demo scan hóa đơn."
+        }
+      ],
+      [
+        "expo-notifications",
+        {
+          "color": "#0f766e"
+        }
+      ]
+    ],
+    "experiments": {
+      "typedRoutes": true
+    }
+  }
+}
